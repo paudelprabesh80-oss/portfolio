@@ -45,7 +45,8 @@ import vpsLogo from './assets/education_logo/vps_logo.png';
 
 // Project Section Logo's
 import githubdetLogo from './assets/work_logo/github_det.png';
-import csprepLogo from './assets/work_logo/cs_prep.png';
+// import csprepLogo from './assets/work_logo/cs_prep.png';
+import mytralogo from './assets/work_logo/Mytra.png'
 import movierecLogo from './assets/work_logo/movie_rec.png';
 import taskremLogo from './assets/work_logo/task_rem.png';
 import npmLogo from './assets/work_logo/npm.png';
@@ -198,92 +199,64 @@ export const SkillsInfo = [
   export const projects = [
     {
       id: 0,
-      title: "GitHub Profile Detective",
-      description:
-        "A powerful and user-friendly React.js application designed to uncover and showcase detailed GitHub profile information. Simply enter a GitHub username, and the app fetches comprehensive data, including profile stats, repositories, followers, and contributions. The intuitive interface ensures a seamless experience, making it a must-visit tool for developers and recruiters.",
-      image: githubdetLogo,
-      tags: ["HTML", "CSS", "JavaScript", "React JS", "API"],
-      github: "https://github.com/codingmastr/GitHub-Profile-Search-App-Using-React-JS",
-      webapp: "https://githubprofiledetective.netlify.app/",
+      title: "Mytra website",
+   description: "A responsive e-commerce web application inspired by Myntra. It replicates key shopping features such as product listing, filtering, and detailed product pages, offering a clean user interface and smooth navigation to enhance the shopping experience.",
+
+      image: mytralogo,
+      tags: ["HTML", "CSS", "JavaScript", "React JS", "Bootstrap"],
+      github: "https://github.com/paudelprabesh80-oss/mytra-clone",
+      webapp: "https://paudelprabesh80-oss.github.io/mytra-clone/",
     },
     {
       id: 1,
-      title: "CS Prep",
+      title: "Social media ",
       description:
-        "A full-stack quiz-based platform designed for GATE/UGC NET students to practice previous year questions and create customized tests. The platform offers comprehensive profile stats and detailed results, helping students track and improve their preparation journey effectively.",
+        "This is a front-end social media application where users can create posts, like or dislike them, and interact with content in real-time. All data is handled locally using front-end technologies, simulating a social media experience without a backend. The project highlights skills in UI design, state management, and interactive features like post reactions and dynamic updates.",
       image: csprepLogo,
-      tags: ["React JS", "Node.js", "MongoDB", "Express", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/CSPrep",
-      webapp: "https://csprep.netlify.app/",
+      tags: ["React JS", , "HTML", "CSS", "JavaScript", "Bootstrap"],
+      github: "https://github.com/paudelprabesh80-oss/react-social",
+      webapp: "https://paudelprabesh80-oss.github.io/react-social/",
     },
     {
       id: 2,
-      title: "Movie Recommendation App",
+      title: "Quiz App",
       description:
-        "A React-based web application that provides movie recommendations based on different criteria, such as genres, user preferences, and popular trends. The intuitive design and smooth experience make it a go-to app for movie enthusiasts.",
+        "This is an interactive Quiz App that allows users to answer multiple-choice questions and get instant results. It provides a clean and user-friendly interface, showing correct answers and scores after each quiz. The app is built using front-end technologies and focuses on logic handling, question navigation, and score calculation without using any backend.",
       image: movierecLogo,
-      tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
-      github: "https://github.com/codingmastr/Movie-Recommendation-App",
-      webapp: "https://movie-recommendation-app-jet.vercel.app/",
+      tags: [ "HTML", "CSS", "JavaScript"],
+      github: "https://github.com/paudelprabesh80-oss/Quiz",
+      webapp: "https://paudelprabesh80-oss.github.io/Quiz/",
     },
     {
       id: 3,
-      title: "Email Validator NPM Package",
+      title: "Todo list",
       description:
-        "An efficient and customizable NPM package for validating email addresses. Built using React.js and Node.js, it provides robust validation features to help developers ensure that email inputs meet required formats and standards.",
+        "This is a To-Do List App built with React.js that allows users to add, edit, delete, and mark tasks as completed. It also includes a reset feature to clear all tasks at once. The app uses React state management and component-based design to provide a smooth and responsive user experience.",
       image: npmLogo,
-      tags: ["React JS", "Node.js", "NPM", "Validation"],
-      github: "https://github.com/codingmastr/cmtk-email-validator",
-      webapp: "https://www.npmjs.com/package/cmtk-email-validator",
+      tags: ["React JS","HTML", "CSS", "JavaScript" ],
+      github: "https://github.com/paudelprabesh80-oss/todolist",
+      webapp: " https://paudelprabesh80-oss.github.io/todolist/",
     },
     {
       id: 4,
-      title: "Task Reminder Chrome Extension Tool",
+      title: "Weather",
       description:
-        "A productivity-boosting Chrome extension designed to help users manage and remember their daily tasks. Built using JavaScript, it offers a simple interface with reminders and task notifications to keep users on track.",
+        "This is a Weather App that allows users to search for a city and view its current weather details such as temperature, humidity, and condition. It uses a weather API to fetch real-time data and displays it in a clean, responsive interface. The project focuses on API integration, DOM manipulation, and a user-friendly design built with front-end technologies",
       image: taskremLogo,
-      tags: ["JavaScript", "Chrome Extension", "HTML", "CSS"],
-      github: "https://github.com/codingmastr/Task-Reminder-Tool",
-      webapp: "chrome://extensions/?id=kngheeibjnnidhfoomkpnbeghackheci",
+      tags: ["JavaScript", "Api", "HTML", "CSS"],
+      github: "https://github.com/paudelprabesh80-oss/Weather",
+      webapp: "https://paudelprabesh80-oss.github.io/Weather/",
     },
     {
       id: 5,
-      title: "Webverse Digital",
+      title: "money tracker",
       description:
-        "The official website for Webverse Digital, a creative digital marketing agency. Built using HTML, CSS, and JavaScript, it features visually appealing animations and a clean design to showcase the agency's services.",
+        "This is a Money Tracker App that allows users to record and monitor their daily expenses and income. Users can add, edit, and delete transactions, and see a summary of their total balance, income, and expenses. The app is built with front-end technologies, focusing on state management, dynamic updates, and a clean, user-friendly interface.",
       image: webverLogo,
-      tags: ["HTML", "CSS", "JavaScript", "Framer Motion"],
-      github: "https://github.com/codingmastr/Webverse-Digital",
-      webapp: "https://webversedigital.com/",
+      tags: ["HTML", "CSS", "JavaScript"],
+      github: "https://github.com/paudelprabesh80-oss/moneytracker",
+      webapp: "https://paudelprabesh80-oss.github.io/moneytracker/",
     },
-    {
-      id: 6,
-      title: "Coding Master",
-      description:
-        "An ed-tech platform where users can access tech and coding-related blogs, notes, interview questions, e-books, and premium content with payment integration. Built with full-stack technologies for a seamless learning experience.",
-      image: cmLogo,
-      tags: ["React JS", "Node.js", "MongoDB", "Express", "Payment Integration"],
-      github: "https://codingmasterweb.in/",
-      webapp: "https://codingmasterweb.in/",
-    },
-    {
-      id: 7,
-      title: "Image Search App",
-      description:
-        "A React.js-based image search application that allows users to search and download high-quality images from the web. Built using external APIs to ensure a vast library of results for various queries.",
-      image: imagesearchLogo,
-      tags: ["React JS", "API", "Search Feature", "CSS", "Javascript"],
-      github: "https://github.com/codingmastr/Image-Search-App",
-      webapp: "https://imagsearch.netlify.app/",
-    },
-    {
-      id: 8,
-      title: "Image Background Remover",
-      description:
-        "An efficient background removal app built with React.js and API integration. Users can upload any image, remove the background, and download the transparent version for further use.",
-      image: removebgLogo,
-      tags: ["React JS", "API", "Image Processing", "HTML", "CSS", "Javascript"],
-      github: "https://github.com/codingmastr/Image-Background-Remover",
-      webapp: "https://removeyourbg.netlify.app/",
-    },
+   
+
   ];  
